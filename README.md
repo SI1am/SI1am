@@ -17,7 +17,7 @@
 <div>
 <h1 align="center">Hi there <img src="https://raw.githubusercontent.com/aemmadi/aemmadi/master/wave.gif" width="35px"> I'm Shivam Singh</h1>
 
-  <h3>Cyber Security Analyst| B.Tech @ GLA University | A passionate developer and Techie!!!</h3>
+  <h3>Cyber Security Analyst | B.Tech @ GLA University | A passionate developer and Techie!!!</h3>
 
 </div>
 
@@ -33,20 +33,20 @@
  💻 B-Tech CSE @ GLA University<br><br>🚀 Exploring Machine Learning, Web Development<br><br>🔥 Actively solving DSA problems on LeetCode & CodeForces
 # Contact me:
 
-  <a href="https://www.linkedin.com/in/neha-singh-4952992a7" target="_blank">
+  <a href="https://www.linkedin.com/in/shivam-singh-772757228" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
-  <a href="mailto:neha.singh.888.j@gmail.com" target="_blank">
+  <a href="mailto:sshivam.mpi0123@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
   
-  <a href="https://x.com/NehaSingh2310" target="_blank">
+  <a href="https://x.com/Shivam1948155" target="_blank">
   <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo" />
 </a>
 
-<a href="https://portfolio-neha-singh.vercel.app/" target="_blank">
+<!-- <a href="https://portfolio-neha-singh.vercel.app/" target="_blank">
   <img src="https://img.shields.io/static/v1?message=Portfolio&logo=internet-explorer&label=&color=blue&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="portfolio logo" />
-</a>
+</a> -->
 <!-- Coloured Line -->
 <h3 align="center">
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
@@ -65,9 +65,9 @@
 
 ### 🔸 LeetCode
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Neha_Singh_j-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Neha_Singh_j/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Shivam_Singh-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/S4ivam/)
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/Neha_Singh_j?theme=light&font=baloo)
+![LeetCode Stats](https://leetcard.jacoblin.cool/S4ivam?theme=light&font=baloo)
 
 <!-- Coloured Line -->
 <h3 align="center">
@@ -76,9 +76,9 @@
 
 ### 🔹 Codeforces
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-nehaSingh0-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/nehaSingh0)
+[![Codeforces](https://img.shields.io/badge/Codeforces-shivam21_s41-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/nehaSingh0)
 
-![Codeforces Stats](https://cf.leed.at?id=nehaSingh0)
+![Codeforces Stats](https://cf.leed.at?id=shivam21_s41)
 
 <!-- Coloured Line -->
 <h3 align="center">
@@ -98,11 +98,11 @@
 <table width="100%" align="center">
 <tr>
 <td>
-  <img width="400em" src="https://github-readme-stats.vercel.app/api?username=Neha-Singh-j&show_icons=true&locale=en&theme=midnight-purple" alt="GitHub Stats"/>
+  <img width="400em" src="https://github-readme-stats.vercel.app/api?username=SI1am&show_icons=true&locale=en&theme=midnight-purple" alt="GitHub Stats"/>
 </td>
 <td>
   <img width="420em"
-       src="https://github-readme-streak-stats-eight.vercel.app?user=Neha-Singh-j&theme=midnight-purple"
+       src="https://github-readme-streak-stats-eight.vercel.app?user=SI1am&theme=midnight-purple"
        alt="Streak Stats"/>
 </td>
 
@@ -116,7 +116,7 @@
 </h3>
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Neha-Singh-j&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=SI1am&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 <!-- Coloured Line -->
 <h3 align="center">
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
@@ -125,7 +125,7 @@
 
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Neha-Singh-j&theme=react-dark&hide_border=true" alt="Contribution Graph" /> <!-- graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SI1am&theme=react-dark&hide_border=true" alt="Contribution Graph" /> <!-- graph -->
 
 <!-- Coloured Line -->
 <h3 align="center">
